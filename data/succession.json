@@ -1,0 +1,213 @@
+{
+  "corpusCommit": "736055ecb1cecf8a1a739a04ae59545ebcbd44fd",
+  "skeletonCommit": "19efb0127dc0829e390e164e9a661e62ed630a57",
+  "nreg": "435-15",
+  "editionDate": "2026-08-05",
+  "sourceSha256": "184b845653f32d17671e1b3c05a9bb6b317c15af107d60e65493cc0f3cc5e195",
+  "textSha256": "161e8f43dcc4c28f83ae8a557e8a31fb75c56b49513eba581da45e65fecc9049",
+  "articleCount": 1329,
+  "records": [
+    {
+      "article": "1241",
+      "key": [
+        1241
+      ],
+      "code": 12410000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19025,
+      "role": "mandatory",
+      "excluded": false,
+      "phrase": "половину частки",
+      "num": 1,
+      "den": 2
+    },
+    {
+      "article": "1261",
+      "key": [
+        1261
+      ],
+      "code": 12610000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19340,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у першу чергу право на спадкування за законом",
+      "queue": 1
+    },
+    {
+      "article": "1262",
+      "key": [
+        1262
+      ],
+      "code": 12620000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19346,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у другу чергу право на спадкування за законом",
+      "queue": 2
+    },
+    {
+      "article": "1263",
+      "key": [
+        1263
+      ],
+      "code": 12630000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19352,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у третю чергу право на спадкування за законом",
+      "queue": 3
+    },
+    {
+      "article": "1264",
+      "key": [
+        1264
+      ],
+      "code": 12640000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19358,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у четверту чергу право на спадкування за законом",
+      "queue": 4
+    },
+    {
+      "article": "1265",
+      "key": [
+        1265
+      ],
+      "code": 12650000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19364,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у п'яту чергу право на спадкування за законом",
+      "queue": 5
+    },
+    {
+      "article": "1265",
+      "key": [
+        1265
+      ],
+      "code": 12650000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 19370,
+      "role": "queue",
+      "excluded": false,
+      "phrase": "у п'яту чергу право на спадкування за законом",
+      "queue": 5
+    },
+    {
+      "article": "1266",
+      "key": [
+        1266
+      ],
+      "code": 12660000,
+      "headingOrdinal": 1,
+      "part": 5,
+      "index": 1,
+      "line": 19391,
+      "role": "equal",
+      "excluded": false,
+      "phrase": "їхнього померлого родича ділиться між ними порівну",
+      "kind": "representation"
+    },
+    {
+      "article": "1267",
+      "key": [
+        1267
+      ],
+      "code": 12670000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19400,
+      "role": "equal",
+      "excluded": false,
+      "phrase": "у спадщині кожного із спадкоємців за законом є рівними",
+      "kind": "heirs"
+    },
+    {
+      "article": "1275",
+      "key": [
+        1275
+      ],
+      "code": 12750000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19529,
+      "role": "outside",
+      "excluded": false,
+      "phrase": "за заповітом і розподіляється між ними порівну",
+      "kind": "will"
+    },
+    {
+      "article": "1275",
+      "key": [
+        1275
+      ],
+      "code": 12750000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 19532,
+      "role": "equal",
+      "excluded": false,
+      "phrase": "ж черги і розподіляється між ними порівну",
+      "kind": "refusal"
+    },
+    {
+      "article": "1275",
+      "key": [
+        1275
+      ],
+      "code": 12750000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 2,
+      "line": 19538,
+      "role": "outside",
+      "excluded": false,
+      "phrase": "прийняли спадщину і розподіляється між ними порівну",
+      "kind": "will"
+    },
+    {
+      "article": "1278",
+      "key": [
+        1278
+      ],
+      "code": 12780000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 19592,
+      "role": "outside",
+      "excluded": false,
+      "phrase": "1 частки кожного спадкоємця у спадщині є рівними",
+      "kind": "will"
+    }
+  ],
+  "counts": {
+    "queue": 6,
+    "equal": 3,
+    "mandatory": 1,
+    "outside": 3
+  }
+}
